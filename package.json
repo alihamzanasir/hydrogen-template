@@ -5,9 +5,9 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "build": "remix vite:build",
+    "build": "node init && remix vite:build",
     "codegen": "shopify hydrogen codegen",
-    "dev": "shopify hydrogen dev --codegen",
+    "dev": "node init && shopify hydrogen dev --codegen",
     "lint": "eslint --no-error-on-unmatched-pattern --ext .js,.ts,.jsx,.tsx .",
     "preview": "netlify serve",
     "typecheck": "tsc"
